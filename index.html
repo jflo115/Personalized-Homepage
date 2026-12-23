@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome Justin — Homepage</title>
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Top Greeting -->
+    <header class="top-header">
+      <div class="greeting-block">
+        <p class="date-display" id="dateDisplay" aria-live="polite"></p>
+        <h1 class="welcome-title">Welcome Justin</h1>
+      </div>
+      <div class="header-actions">
+        <span class="clock-pill" id="clockDisplay" aria-live="polite"></span>
+        <button type="button" class="icon-btn" id="editModeBtn" aria-pressed="false" title="Customize favorite sites">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9" />
+            <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z" />
+          </svg>
+          <span>Edit Sites</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Top Center: Favorite Sites / Apps -->
+    <main class="main-content">
+      <section class="favorites-section" aria-labelledby="favoritesHeading">
+        <div class="section-header centered">
+          <h2 id="favoritesHeading" class="section-label">Favorite Sites</h2>
+          <p class="section-hint" id="editHint">Click a spot to visit, or add your own go-to sites.</p>
+        </div>
+
+        <div class="favorites-grid" id="favoritesGrid" role="list">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </section>
+
+      <!-- Under the Apps: Sports Section (LaLiga & Premier League Standings) -->
+      <section class="sports-section" aria-labelledby="sportsHeading">
+        <div class="sports-header">
+          <div class="sports-header-row">
+            <div class="sports-title-group">
+              <h2 id="sportsHeading" class="section-heading">Sports</h2>
+              <span class="league-pill" id="standingsSeasonPill">Live Standings</span>
+            </div>
+            <div class="sports-actions">
+              <span class="standings-updated" id="standingsUpdated" aria-live="polite">Loading standings...</span>
+              <button type="button" class="icon-btn" id="refreshStandingsBtn" title="Refresh standings">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+                  <polyline points="21 3 21 9 15 9" />
+                </svg>
+                <span>Refresh</span>
+              </button>
+            </div>
+          </div>
+          <p class="sports-subtitle">Current LaLiga and Premier League tables side by side.</p>
+        </div>
+
+        <div class="standings-grid">
+          <article class="league-card" aria-labelledby="laligaHeading">
+            <header class="league-card-header">
+              <div>
+                <span class="sports-tag">Spain</span>
+                <h3 id="laligaHeading">LaLiga</h3>
+              </div>
+              <span class="status-pill" id="laligaSeason">Loading...</span>
+            </header>
+            <div class="table-wrap" id="laligaTableWrap">
+              <p class="standings-state">Loading LaLiga standings...</p>
+            </div>
+          </article>
+
+          <article class="league-card" aria-labelledby="premierHeading">
+            <header class="league-card-header">
+              <div>
+                <span class="sports-tag">England</span>
+                <h3 id="premierHeading">Premier League</h3>
+              </div>
+              <span class="status-pill" id="premierSeason">Loading...</span>
+            </header>
+            <div class="table-wrap" id="premierTableWrap">
+              <p class="standings-state">Loading Premier League standings...</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- College Wrestling D1 Duals -->
+        <div class="wrestling-panel" aria-labelledby="wrestlingHeading">
+          <div class="wrestling-header-row">
+            <div class="sports-title-group">
+              <h3 id="wrestlingHeading" class="subsection-heading">College Wrestling — D1 Duals</h3>
+              <span class="priority-pill">Priority: Big Ten · Big 12 · ACC</span>
+            </div>
+            <div class="sports-actions">
+              <span class="standings-updated" id="wrestlingUpdated" aria-live="polite">Loading duals...</span>
+              <button type="button" class="icon-btn" id="refreshWrestlingBtn" title="Fetch latest D1 duals now">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+                  <polyline points="21 3 21 9 15 9" />
+                </svg>
+                <span>Refresh</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="wrestling-controls">
+            <div class="filter-group" id="wrestlingViewFilters" role="group" aria-label="Duals timeframe">
+              <button type="button" class="filter-pill active" data-view="upcoming">Today &amp; Upcoming</button>
+              <button type="button" class="filter-pill" data-view="finals">Recent Finals</button>
+              <button type="button" class="filter-pill" data-view="all">All Duals</button>
+            </div>
+
+            <div class="filter-group" id="wrestlingConfFilters" role="group" aria-label="Conference filter">
+              <button type="button" class="filter-pill active" data-conf="all">All D1 (Priority First)</button>
+              <button type="button" class="filter-pill" data-conf="priority">Priority Only</button>
+              <button type="button" class="filter-pill" data-conf="Big Ten">Big Ten</button>
+              <button type="button" class="filter-pill" data-conf="Big 12">Big 12</button>
+              <button type="button" class="filter-pill" data-conf="ACC">ACC</button>
+            </div>
+
+            <span class="wrestling-count" id="wrestlingCount"></span>
+          </div>
+
+          <div class="wrestling-pager hidden" id="wrestlingPager" aria-label="Wrestling date pages">
+            <button type="button" class="pager-btn" id="wrestlingPrevBtn" aria-label="Previous date">&larr; Prev</button>
+            <div class="date-tabs" id="wrestlingDateTabs" role="tablist" aria-label="Dates"></div>
+            <div class="pager-right">
+              <span class="pager-status" id="wrestlingPageStatus"></span>
+              <button type="button" class="pager-btn" id="wrestlingNextBtn" aria-label="Next date">Next &rarr;</button>
+            </div>
+          </div>
+
+          <div class="wrestling-list" id="wrestlingList">
+            <p class="standings-state">Loading D1 wrestling duals...</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Add / Edit Favorite Site Modal -->
+  <dialog class="site-modal" id="siteModal" aria-labelledby="modalTitle">
+    <form class="modal-form" id="siteForm" method="dialog">
+      <div class="modal-header">
+        <h3 id="modalTitle">Add Favorite Site</h3>
+        <button type="button" class="close-btn" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      </div>
+
+      <input type="hidden" id="slotIndex" />
+
+      <label class="field">
+        <span>Site Name</span>
+        <input type="text" id="siteName" placeholder="e.g. YouTube, ESPN, GitHub" maxlength="28" required />
+      </label>
+
+      <label class="field">
+        <span>URL</span>
+        <input type="text" id="siteUrl" placeholder="https://example.com" required />
+      </label>
+
+      <div class="field">
+        <label for="siteCustomIcon">Custom Icon (Optional)</label>
+        <div class="icon-input-row">
+          <input type="text" id="siteCustomIcon" placeholder="Image URL, uploaded image, or emoji" />
+          <label class="btn-secondary upload-btn" title="Upload an image from your computer">
+            Upload
+            <input type="file" id="siteIconFile" accept="image/*" hidden />
+          </label>
+          <button type="button" class="btn-secondary clear-icon-btn hidden" id="clearCustomIconBtn" aria-label="Clear custom icon" title="Clear custom icon">&times;</button>
+        </div>
+        <small class="field-hint">Leave blank to use the site's favicon, then fall back to a letter.</small>
+      </div>
+
+      <div class="field">
+        <span>Accent Color</span>
+        <div class="color-swatches" id="colorSwatches" role="radiogroup" aria-label="Tile accent color">
+          <button type="button" class="swatch active" data-color="#38bdf8" style="--swatch: #38bdf8" aria-label="Sky Blue"></button>
+          <button type="button" class="swatch" data-color="#34d399" style="--swatch: #34d399" aria-label="Emerald"></button>
+          <button type="button" class="swatch" data-color="#f59e0b" style="--swatch: #f59e0b" aria-label="Amber"></button>
+          <button type="button" class="swatch" data-color="#f43f5e" style="--swatch: #f43f5e" aria-label="Rose"></button>
+          <button type="button" class="swatch" data-color="#a78bfa" style="--swatch: #a78bfa" aria-label="Violet"></button>
+          <button type="button" class="swatch" data-color="#94a3b8" style="--swatch: #94a3b8" aria-label="Slate"></button>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-danger hidden" id="clearSlotBtn">Clear Spot</button>
+        <div class="modal-right-actions">
+          <button type="button" class="btn-secondary" id="cancelModalBtn">Cancel</button>
+          <button type="submit" class="btn-primary">Save Spot</button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js?v=3"></script>
+</body>
+</html>
