@@ -1,13 +1,13 @@
 {
   "source": "collegewrestling.com",
-  "updatedAt": "2026-12-23T22:51:47.991906+00:00",
+  "updatedAt": "2026-12-24T05:57:05.137862+00:00",
   "priorityConferences": [
     "Big Ten",
     "Big 12",
     "ACC"
   ],
-  "totalDuals": 122,
-  "priorityDualsCount": 82,
+  "totalDuals": 124,
+  "priorityDualsCount": 83,
   "duals": [
     {
       "dateLabel": "Thursday, December 10, 2026",
@@ -3495,6 +3495,62 @@
       ],
       "isPriority": true,
       "priorityRank": 2
+    },
+    {
+      "dateLabel": "Thursday, January 14, 2027",
+      "dateIso": "2027-01-14",
+      "away": {
+        "name": "Edinboro",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/edinboro-BNE44jyt.webp",
+        "conference": "MAC"
+      },
+      "home": {
+        "name": "Clarion",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/clarion-Ckkdm8fK.webp",
+        "conference": "MAC"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-15T00:00:00.000Z",
+      "watchLabel": "FloWrestling",
+      "watchUrl": "https://www.flowrestling.org/nextgen/events/16168204/information",
+      "detailUrl": "https://collegewrestling.com/duals/cb519eee-512e-486c-be95-624efb59235a/edinboro-vs-clarion",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Thursday, January 14, 2027",
+      "dateIso": "2027-01-14",
+      "away": {
+        "name": "West Virginia",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/data:image/webp;base64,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bnRJRD0ieG1wLmRpZDo5ZTI5NjI5Yy01YWMwLWU0NGUtYThmZC1iNzI3NjVmMTg1MzUiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6NkJEOERGMTc2NTkyMTFFNzk2N0VDMTI3OEUyRTQ0RkQiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6NkJEOERGMTY2NTkyMTFFNzk2N0VDMTI3OEUyRTQ0RkQiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTUuNSAoTWFjaW50b3NoKSI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOmIzNzg2ZjA0LWY2MzMtNGQ3Mi1hZGRjLWI5ZjQ0MzE5MGE2YSIgc3RSZWY6ZG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOmRlZDlkMTU0LWE2MzMtMTE3YS04MDM2LWY0YmE1MzUyNTlmMyIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Pg==",
+        "conference": "Big 12"
+      },
+      "home": {
+        "name": "Missouri",
+        "rank": 9,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/missouri-CJboYaYk.png",
+        "conference": "Big 12"
+      },
+      "status": "7:30 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-15T00:30:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/7403aae5-695a-4d18-95e3-9cf470d1ebc4/west-virginia-vs-missouri",
+      "priorityConferences": [
+        "Big 12"
+      ],
+      "isPriority": true,
+      "priorityRank": 1
     }
   ]
 }
