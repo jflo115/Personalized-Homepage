@@ -1,6 +1,6 @@
 {
   "source": "collegewrestling.com",
-  "updatedAt": "2026-12-27T13:04:40.768908+00:00",
+  "updatedAt": "2026-12-27T19:41:49.362486+00:00",
   "priorityConferences": [
     "Big Ten",
     "Big 12",
@@ -2948,8 +2948,8 @@
       "status": "7:00 PM",
       "isFinal": false,
       "datetimeIso": "2027-01-16T00:00:00.000Z",
-      "watchLabel": "",
-      "watchUrl": "",
+      "watchLabel": "ESPN",
+      "watchUrl": "https://www.espn.com/watch/player/_/id/5ce8205e-d6f3-4f78-9a46-038410e43b70",
       "detailUrl": "https://collegewrestling.com/duals/6a744031-382b-44d7-8bf2-87ca19b16135/ohio-vs-rider",
       "priorityConferences": [],
       "isPriority": false,
