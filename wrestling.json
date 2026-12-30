@@ -1,6 +1,6 @@
 {
   "source": "collegewrestling.com",
-  "updatedAt": "2026-12-29T23:29:55.438110+00:00",
+  "updatedAt": "2026-12-30T06:09:07.393143+00:00",
   "priorityConferences": [
     "Big Ten",
     "Big 12",
@@ -601,16 +601,16 @@
       "dateLabel": "Sunday, December 20, 2026",
       "dateIso": "2026-12-20",
       "away": {
-        "name": "Hofstra",
+        "name": "Purdue",
         "rank": null,
-        "score": 13,
-        "logo": "https://collegewrestling.com/assets/hofstra-DPK4Ys9U.webp",
-        "conference": "EIWA"
+        "score": 24,
+        "logo": "https://collegewrestling.com/assets/purdue-SY7aLUKR.webp",
+        "conference": "Big Ten"
       },
       "home": {
         "name": "Bucknell",
         "rank": null,
-        "score": 28,
+        "score": 13,
         "logo": "https://collegewrestling.com/assets/bucknell-vEPHTH9I.webp",
         "conference": "EIWA"
       },
@@ -619,10 +619,12 @@
       "datetimeIso": "",
       "watchLabel": "ESPN+",
       "watchUrl": "https://www.espn.com/watch/player/_/id/3a322904-61fa-400b-ae82-fd42d47e376f",
-      "detailUrl": "https://collegewrestling.com/duals/5da7c674-6f7b-4484-b513-b72cfd219431/hofstra-vs-bucknell",
-      "priorityConferences": [],
-      "isPriority": false,
-      "priorityRank": 99
+      "detailUrl": "https://collegewrestling.com/duals/7c3eab47-85db-4ebe-b1a5-eeed440b31a9/purdue-vs-bucknell",
+      "priorityConferences": [
+        "Big Ten"
+      ],
+      "isPriority": true,
+      "priorityRank": 0
     },
     {
       "dateLabel": "Sunday, December 20, 2026",
@@ -882,35 +884,6 @@
       "dateLabel": "Sunday, December 20, 2026",
       "dateIso": "2026-12-20",
       "away": {
-        "name": "Purdue",
-        "rank": null,
-        "score": 24,
-        "logo": "https://collegewrestling.com/assets/purdue-SY7aLUKR.webp",
-        "conference": "Big Ten"
-      },
-      "home": {
-        "name": "Bucknell",
-        "rank": null,
-        "score": 13,
-        "logo": "https://collegewrestling.com/assets/bucknell-vEPHTH9I.webp",
-        "conference": "EIWA"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "ESPN+",
-      "watchUrl": "https://www.espn.com/watch/player/_/id/3a322904-61fa-400b-ae82-fd42d47e376f",
-      "detailUrl": "https://collegewrestling.com/duals/7c3eab47-85db-4ebe-b1a5-eeed440b31a9/purdue-vs-bucknell",
-      "priorityConferences": [
-        "Big Ten"
-      ],
-      "isPriority": true,
-      "priorityRank": 0
-    },
-    {
-      "dateLabel": "Sunday, December 20, 2026",
-      "dateIso": "2026-12-20",
-      "away": {
         "name": "Northwestern",
         "rank": null,
         "score": 16,
@@ -964,6 +937,35 @@
       ],
       "isPriority": true,
       "priorityRank": 1
+    },
+    {
+      "dateLabel": "Sunday, December 20, 2026",
+      "dateIso": "2026-12-20",
+      "away": {
+        "name": "Purdue",
+        "rank": null,
+        "score": 29,
+        "logo": "https://collegewrestling.com/assets/purdue-SY7aLUKR.webp",
+        "conference": "Big Ten"
+      },
+      "home": {
+        "name": "Hofstra",
+        "rank": null,
+        "score": 16,
+        "logo": "https://collegewrestling.com/assets/hofstra-DPK4Ys9U.webp",
+        "conference": "EIWA"
+      },
+      "status": "Final",
+      "isFinal": true,
+      "datetimeIso": "",
+      "watchLabel": "ESPN+",
+      "watchUrl": "https://www.espn.com/watch/player/_/id/3a322904-61fa-400b-ae82-fd42d47e376f",
+      "detailUrl": "https://collegewrestling.com/duals/ec775171-7104-4204-8942-03d5d267ecac/purdue-vs-hofstra",
+      "priorityConferences": [
+        "Big Ten"
+      ],
+      "isPriority": true,
+      "priorityRank": 0
     },
     {
       "dateLabel": "Sunday, December 20, 2026",
@@ -1142,17 +1144,17 @@
       "dateLabel": "Sunday, December 20, 2026",
       "dateIso": "2026-12-20",
       "away": {
-        "name": "Purdue",
-        "rank": null,
-        "score": 29,
-        "logo": "https://collegewrestling.com/assets/purdue-SY7aLUKR.webp",
-        "conference": "Big Ten"
-      },
-      "home": {
         "name": "Hofstra",
         "rank": null,
-        "score": 16,
+        "score": 13,
         "logo": "https://collegewrestling.com/assets/hofstra-DPK4Ys9U.webp",
+        "conference": "EIWA"
+      },
+      "home": {
+        "name": "Bucknell",
+        "rank": null,
+        "score": 28,
+        "logo": "https://collegewrestling.com/assets/bucknell-vEPHTH9I.webp",
         "conference": "EIWA"
       },
       "status": "Final",
@@ -1160,12 +1162,10 @@
       "datetimeIso": "",
       "watchLabel": "ESPN+",
       "watchUrl": "https://www.espn.com/watch/player/_/id/3a322904-61fa-400b-ae82-fd42d47e376f",
-      "detailUrl": "https://collegewrestling.com/duals/ec775171-7104-4204-8942-03d5d267ecac/purdue-vs-hofstra",
-      "priorityConferences": [
-        "Big Ten"
-      ],
-      "isPriority": true,
-      "priorityRank": 0
+      "detailUrl": "https://collegewrestling.com/duals/5da7c674-6f7b-4484-b513-b72cfd219431/hofstra-vs-bucknell",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
     },
     {
       "dateLabel": "Monday, December 21, 2026",
