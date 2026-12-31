@@ -1,6 +1,6 @@
 {
   "source": "collegewrestling.com",
-  "updatedAt": "2026-12-31T06:08:28.951644+00:00",
+  "updatedAt": "2026-12-31T14:23:54.329729+00:00",
   "priorityConferences": [
     "Big Ten",
     "Big 12",
@@ -1304,8 +1304,8 @@
       "status": "1:00 PM",
       "isFinal": false,
       "datetimeIso": "2027-01-03T18:00:00.000Z",
-      "watchLabel": "",
-      "watchUrl": "",
+      "watchLabel": "ESPN+",
+      "watchUrl": "https://www.espn.com/watch/player/_/id/acfd0206-c637-40ce-b282-c9dbabe06d1d",
       "detailUrl": "https://collegewrestling.com/duals/d0ad12fe-e2e5-4f87-8469-9003649da9b1/liu-vs-columbia",
       "priorityConferences": [],
       "isPriority": false,
