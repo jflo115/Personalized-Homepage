@@ -1,12 +1,12 @@
 {
   "source": "collegewrestling.com",
-  "updatedAt": "2026-12-30T23:55:30.969008+00:00",
+  "updatedAt": "2026-12-31T06:08:28.951644+00:00",
   "priorityConferences": [
     "Big Ten",
     "Big 12",
     "ACC"
   ],
-  "totalDuals": 131,
+  "totalDuals": 134,
   "priorityDualsCount": 72,
   "duals": [
     {
@@ -3691,6 +3691,87 @@
       "watchLabel": "FloWrestling",
       "watchUrl": "https://www.flowrestling.org/events/21B8s0QB3fPnVlqX/live/403009",
       "detailUrl": "https://collegewrestling.com/duals/b5719179-3ef1-416e-a9d0-867f64ca8194/little-rock-vs-cal-state-bakersfield",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Thursday, January 21, 2027",
+      "dateIso": "2027-01-21",
+      "away": {
+        "name": "Clarion",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/clarion-Ckkdm8fK.webp",
+        "conference": "MAC"
+      },
+      "home": {
+        "name": "Bloomsburg",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/bloomsburg-BBDsCAbO.webp",
+        "conference": "MAC"
+      },
+      "status": "6:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-21T23:00:00.000Z",
+      "watchLabel": "FloWrestling",
+      "watchUrl": "https://www.flowrestling.org/events/2BfMU5wDKHW1c9b8/live/408171",
+      "detailUrl": "https://collegewrestling.com/duals/7d4f5b11-cae8-40cd-9979-01d0c0e97404/clarion-vs-bloomsburg",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Thursday, January 21, 2027",
+      "dateIso": "2027-01-21",
+      "away": {
+        "name": "Lock Haven",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/lock-haven-Bk47_IkC.webp",
+        "conference": "MAC"
+      },
+      "home": {
+        "name": "Central Michigan",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/central-michigan-CwRtO8Cg.webp",
+        "conference": "MAC"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-22T00:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/52514602-559e-4d67-b92a-a7c16992e386/lock-haven-vs-central-michigan",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Thursday, January 21, 2027",
+      "dateIso": "2027-01-21",
+      "away": {
+        "name": "Rider",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/rider-DUUN1rhF.webp",
+        "conference": "MAC"
+      },
+      "home": {
+        "name": "Edinboro",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/edinboro-BNE44jyt.webp",
+        "conference": "MAC"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-22T00:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/3a53c850-4ed7-4b9c-bc53-818302e5370a/rider-vs-edinboro",
       "priorityConferences": [],
       "isPriority": false,
       "priorityRank": 99
