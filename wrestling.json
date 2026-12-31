@@ -1,6 +1,6 @@
 {
   "source": "collegewrestling.com",
-  "updatedAt": "2026-12-31T14:23:54.329729+00:00",
+  "updatedAt": "2026-12-31T21:21:48.224182+00:00",
   "priorityConferences": [
     "Big Ten",
     "Big 12",
@@ -1275,8 +1275,8 @@
       "status": "1:00 PM",
       "isFinal": false,
       "datetimeIso": "2027-01-03T18:00:00.000Z",
-      "watchLabel": "",
-      "watchUrl": "",
+      "watchLabel": "B1G+",
+      "watchUrl": "https://www.bigtenplus.com/en-int/livestream/clarion-at-9-ohio-state/2320040",
       "detailUrl": "https://collegewrestling.com/duals/fe46bcaa-34a5-4f77-b3e1-356ff0dfbd62/clarion-vs-ohio-state",
       "priorityConferences": [
         "Big Ten"
