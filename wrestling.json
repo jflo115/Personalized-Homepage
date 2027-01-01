@@ -1,13 +1,13 @@
 {
   "source": "collegewrestling.com",
-  "updatedAt": "2026-12-31T21:21:48.224182+00:00",
+  "updatedAt": "2027-01-01T06:42:58.240328+00:00",
   "priorityConferences": [
     "Big Ten",
     "Big 12",
     "ACC"
   ],
-  "totalDuals": 134,
-  "priorityDualsCount": 72,
+  "totalDuals": 154,
+  "priorityDualsCount": 85,
   "duals": [
     {
       "dateLabel": "Friday, December 18, 2026",
@@ -1470,8 +1470,8 @@
       "status": "3:00 PM",
       "isFinal": false,
       "datetimeIso": "2027-01-08T20:00:00.000Z",
-      "watchLabel": "",
-      "watchUrl": "",
+      "watchLabel": "ESPN+",
+      "watchUrl": "https://www.espn.com/watch/player/_/id/f4547294-d354-40d4-9a89-e1052db9ecd7",
       "detailUrl": "https://collegewrestling.com/duals/7bbda7ed-2ab5-4bf4-b5f4-e15ebea4bfab/appalachian-state-vs-vmi",
       "priorityConferences": [],
       "isPriority": false,
@@ -1497,8 +1497,8 @@
       "status": "7:00 PM",
       "isFinal": false,
       "datetimeIso": "2027-01-09T00:00:00.000Z",
-      "watchLabel": "",
-      "watchUrl": "",
+      "watchLabel": "ACCNX",
+      "watchUrl": "https://www.espn.com/watch/player/_/id/a708a16f-5d63-4685-825a-bfd903307da7",
       "detailUrl": "https://collegewrestling.com/duals/f47574d3-9fc1-4f95-a06e-6a1a0030e255/duke-vs-nc-state",
       "priorityConferences": [
         "ACC"
@@ -1609,8 +1609,8 @@
       "status": "8:00 PM",
       "isFinal": false,
       "datetimeIso": "2027-01-09T01:00:00.000Z",
-      "watchLabel": "",
-      "watchUrl": "",
+      "watchLabel": "FloWrestling",
+      "watchUrl": "https://www.flowrestling.org/events/16215762-2027-arizona-state-vs-wyoming/information",
       "detailUrl": "https://collegewrestling.com/duals/4893011c-b5ae-468a-9725-281e131de647/arizona-state-vs-wyoming",
       "priorityConferences": [
         "Big 12"
@@ -1638,8 +1638,8 @@
       "status": "8:00 PM",
       "isFinal": false,
       "datetimeIso": "2027-01-09T01:00:00.000Z",
-      "watchLabel": "",
-      "watchUrl": "",
+      "watchLabel": "ESPN+",
+      "watchUrl": "https://www.espn.com/watch/player/_/id/49e700b2-83ae-4d30-a47e-1bc9f2c64bb8",
       "detailUrl": "https://collegewrestling.com/duals/3390c732-a0f9-4a10-be5d-17fd51e03f47/missouri-vs-oklahoma",
       "priorityConferences": [
         "Big 12"
@@ -1808,8 +1808,8 @@
       "status": "6:30 PM",
       "isFinal": false,
       "datetimeIso": "2027-01-09T23:30:00.000Z",
-      "watchLabel": "",
-      "watchUrl": "",
+      "watchLabel": "ESPN+",
+      "watchUrl": "https://www.espn.com/watch/player/_/id/2231ac9e-832b-485e-878d-9a1e5a23f0da",
       "detailUrl": "https://collegewrestling.com/duals/15c38817-6953-4514-91cc-292b95db4e54/lehigh-vs-cornell",
       "priorityConferences": [],
       "isPriority": false,
@@ -2178,8 +2178,8 @@
       "status": "3:00 PM",
       "isFinal": false,
       "datetimeIso": "2027-01-10T20:00:00.000Z",
-      "watchLabel": "",
-      "watchUrl": "",
+      "watchLabel": "ESPN+",
+      "watchUrl": "https://www.espn.com/watch/player/_/id/a724b5dc-5592-4d0b-bf7c-ab5edc847f6c",
       "detailUrl": "https://collegewrestling.com/duals/9e4eebc2-1947-4adf-93b8-43c414e4694f/rider-vs-oklahoma",
       "priorityConferences": [
         "Big 12"
@@ -3775,6 +3775,572 @@
       "priorityConferences": [],
       "isPriority": false,
       "priorityRank": 99
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Penn State",
+        "rank": 1,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/penn-state-Bh_Vc5Cl.png",
+        "conference": "Big Ten"
+      },
+      "home": {
+        "name": "Michigan State",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/michigan-state-Hw20k03f.webp",
+        "conference": "Big Ten"
+      },
+      "status": "6:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-22T23:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/c639385e-3ad9-416c-98b4-de3c98f77901/penn-state-vs-michigan-state",
+      "priorityConferences": [
+        "Big Ten"
+      ],
+      "isPriority": true,
+      "priorityRank": 0
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Ohio",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/data:image/webp;base64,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",
+        "conference": "MAC"
+      },
+      "home": {
+        "name": "VMI",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/vmi-D8nbKiJS.webp",
+        "conference": "SoCon"
+      },
+      "status": "6:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-22T23:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/43fec4b1-2d0b-4e0f-8bdb-b5405a300ec6/ohio-vs-vmi",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Appalachian State",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/appalachian-state-Dr9lVPyz.webp",
+        "conference": "SoCon"
+      },
+      "home": {
+        "name": "NC State",
+        "rank": 13,
+        "score": null,
+        "logo": "https://collegewrestling.com/__l5e/assets-v1/e87fcb8e-a892-4304-b307-28fdd2a971a7/nc-state.png",
+        "conference": "ACC"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T00:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/d525fc16-d4e3-4d99-a59c-23fedf477501/appalachian-state-vs-nc-state",
+      "priorityConferences": [
+        "ACC"
+      ],
+      "isPriority": true,
+      "priorityRank": 2
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Chattanooga",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/chattanooga-Dh-oa5Ca.webp",
+        "conference": "SoCon"
+      },
+      "home": {
+        "name": "The Citadel",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/the-citadel-5ei2xFVu.webp",
+        "conference": "SoCon"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T00:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/7c5175fc-1f25-401e-abdb-950a40db9dc7/chattanooga-vs-the-citadel",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Princeton",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/princeton-oqqh78K2.webp",
+        "conference": "Ivy League"
+      },
+      "home": {
+        "name": "Columbia",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/data:image/webp;base64,UklGRrQIAABXRUJQVlA4WAoAAAAcAAAAxwAAxwAAQUxQSLcBAAABkHPbtqlJZ4xCZtu2K/qysityVdu2bdv2G+O2EdWPaETK3LHi3cbre+9uv4iYAPGmHJpU6tNpbZCRIppnbT/lQLPN5gkdtdeBjmtNk7/WgaYNk7RWQdu1MoxQY4xS0HitPEa8IYJ2KejtEWLMkH8KejdHqQIH+Q44CHVAwl6QMEuRkKNAwl6QUHuZhb0goUaxsBwk+J1joQEsLKHhCAvxigUfWBiiYQkNG2nYRcMRGo7TcOpvBW+Pn/uGdjZBvmGEnc39Fpl/X7l8yo2XbUj8xKX37ce1z6wILo23oNsuCbQgG/T85/nPo0xMhBtjbCjnOtx4q9mCMuHO2l8QW175kfAS8SQ8QsxfplJpyLSzg7PmfvWstXb2A+vv+C+HvTRsoWEVDVNoaKOhiAa/cyzIdhrG0pCjWJCDNIyiIchhQebSEKFYkAmKBTlOQ6ViQYYusyBLFAuySrEgyxULMkGxIF1HWJBmGvzG1pIgsn2IBVlwT1sNppGIe58IrOwaO3e5TjeWGkek9BmATNHwPeOIBB0HgJfD26eP6tNoNwwkIqELHkPDSSb6ZJJvaMnG7RrdIp7/f34DAFZQOCD6AgAAUB4AnQEqyADIAD6RRpxKJaQioajzyNiwEgllbuNAHHYNx9meVfx21zaXqA2y/mT/Yj1rfRf/nN8d3bDJaYQZYoOyzyQiNuFZBtXm1UUkDLTvzJRulcSFQBiQ1QZAtDkVZRSatFfnHtdktwrDjciuMXvfWFp7gioWaNwLpVjke0uZzNngyzqFRFxPEwNj/Z3rV2YQS9Z4gA18MaBueLakR2RSxkGTT1YixLKqBUHkEu+IkMZ8C40OIEpTJ3kAUnk7+W2yfqRnpHXHIqD11wpowgl/nfu8mCw3zFaW97K7DrzM5dXhlryMa9WhuxVASPrfbSK4debV2RtwrBgA/v5zYBsfZeowf3VDXAp/ZzcuZivnG6I5LRRdD/J6VUn2oOpuexSb6qxvSyRr5wHkFdrnM5KpXo7OZnv9+RrQfrJRQiAZx7gNy5xLLOGctei4feoMl4FT+1HpbfQK8VZTCH9lLCUYpkMfsikfqJQ1quEhpYhF/6QEHpiq7ddJKLibdgbN3Wha/JNzvfwC+n8Yv47rWqn0cviaEpUpAHSteTVUabkeCqOCm/2FxFpYE6FayP9GddhssWwqaLaMu+2UQO+B1U+6byJntfUH0lWRf568TW/4C0jOrM3sf/sZAT84DcyffnlhO9kEa9a5mlGM2e0+cLpsD4C16F3SuCSnL6+CYE/AwcBqVptXOuASeFYpuc/bHpMurIvsIjz93fGSBkeDo/ypyu81SKFIi3pU7m2sGxNLi9CrijfjaEm10Z1s86WAdwLFfTgmJizE9eQhBKj0o1GoTtrpuzIcDgAHzsMYfxP+eUH1wR9pGMbYzVk7Ly1HoPhsaSsxEdkFtifQDLnDoDH9W6j4JsQG60SAgi9jDTg8zs2Kvd59V1tV3zfx9Y2OLOynHN0lklFNyJiUvT+I8tEmmcTpOVOxyhDxAJdAQapL415yz4xbmLK4lBbNuMjIdzkfqBf3+To/k0eYwwhbOODhmGTG/u/zqHMGLNOSL+9xF76BzPYxhQAARVhJRroAAABFeGlmAABJSSoACAAAAAYAEgEDAAEAAAABAAAAGgEFAAEAAABWAAAAGwEFAAEAAABeAAAAKAEDAAEAAAACAAAAEwIDAAEAAAABAAAAaYcEAAEAAABmAAAAAAAAAEgAAAABAAAASAAAAAEAAAAGAACQBwAEAAAAMDIxMAGRBwAEAAAAAQIDAACgBwAEAAAAMDEwMAGgAwABAAAA//8AAAKgBAABAAAAyAAAAAOgBAABAAAAyAAAAAAAAABYTVAgEgMAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTQwIDc5LjE2MDQ1MSwgMjAxNy8wNS8wNi0wMTowODoyMSAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTggKE1hY2ludG9zaCkiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MzI1MkI0Rjk3MzI3MTFFOEJENEQ5QjFCNUIzMzkxMEYiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MzI1MkI0RkE3MzI3MTFFOEJENEQ5QjFCNUIzMzkxMEYiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDozMjUyQjRGNzczMjcxMUU4QkQ0RDlCMUI1QjMzOTEwRiIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDozMjUyQjRGODczMjcxMUU4QkQ0RDlCMUI1QjMzOTEwRiIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Pg==",
+        "conference": "Ivy League"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T00:00:00.000Z",
+      "watchLabel": "ESPN",
+      "watchUrl": "https://www.espn.com/watch/catalog/30f2f3fd-cdcd-30ef-8c0f-063ac28d5661/college-wrestling",
+      "detailUrl": "https://collegewrestling.com/duals/5a64ba2f-0c7b-41ad-95f3-1f2cda93ed58/princeton-vs-columbia",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Virginia Tech",
+        "rank": 5,
+        "score": null,
+        "logo": "https://collegewrestling.com/__l5e/assets-v1/ebe0389b-e641-4194-ba04-c69fab8dd715/virginia-tech.png",
+        "conference": "ACC"
+      },
+      "home": {
+        "name": "Duke",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/data:image/webp;base64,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",
+        "conference": "ACC"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T00:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/2b3a1a33-4ee7-409c-b452-98ce836551f4/virginia-tech-vs-duke",
+      "priorityConferences": [
+        "ACC"
+      ],
+      "isPriority": true,
+      "priorityRank": 2
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Iowa State",
+        "rank": 6,
+        "score": null,
+        "logo": "https://collegewrestling.com/__l5e/assets-v1/0d1a2b74-b045-4961-a3d0-0ed8a9f7f8f2/iowa-state.png",
+        "conference": "Big 12"
+      },
+      "home": {
+        "name": "West Virginia",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/data:image/webp;base64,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bnRJRD0ieG1wLmRpZDo5ZTI5NjI5Yy01YWMwLWU0NGUtYThmZC1iNzI3NjVmMTg1MzUiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6NkJEOERGMTc2NTkyMTFFNzk2N0VDMTI3OEUyRTQ0RkQiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6NkJEOERGMTY2NTkyMTFFNzk2N0VDMTI3OEUyRTQ0RkQiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTUuNSAoTWFjaW50b3NoKSI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOmIzNzg2ZjA0LWY2MzMtNGQ3Mi1hZGRjLWI5ZjQ0MzE5MGE2YSIgc3RSZWY6ZG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOmRlZDlkMTU0LWE2MzMtMTE3YS04MDM2LWY0YmE1MzUyNTlmMyIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Pg==",
+        "conference": "Big 12"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T00:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/8431444c-6b73-47e2-961d-db83656d9db9/iowa-state-vs-west-virginia",
+      "priorityConferences": [
+        "Big 12"
+      ],
+      "isPriority": true,
+      "priorityRank": 1
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Rider",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/rider-DUUN1rhF.webp",
+        "conference": "MAC"
+      },
+      "home": {
+        "name": "Kent State",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/kent-state-DOd8D7W8.webp",
+        "conference": "MAC"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T00:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/cf193e61-b13e-4605-bef7-31863481873a/rider-vs-kent-state",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Purdue",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/purdue-SY7aLUKR.webp",
+        "conference": "Big Ten"
+      },
+      "home": {
+        "name": "Michigan",
+        "rank": 10,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/michigan-C7uQuvfw.png",
+        "conference": "Big Ten"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T00:00:00.000Z",
+      "watchLabel": "B1G+",
+      "watchUrl": "https://www.bigtenplus.com/en-int/livestream/purdue-at-michigan/2320170",
+      "detailUrl": "https://collegewrestling.com/duals/e4855978-8d9d-44d0-a869-9d26bb3d9540/purdue-vs-michigan",
+      "priorityConferences": [
+        "Big Ten"
+      ],
+      "isPriority": true,
+      "priorityRank": 0
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Pitt",
+        "rank": 16,
+        "score": null,
+        "logo": "https://collegewrestling.com/__l5e/assets-v1/0569e73f-e5a9-4e9e-81ab-9955393cb0cc/pittsburgh.png",
+        "conference": "ACC"
+      },
+      "home": {
+        "name": "Virginia",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/__l5e/assets-v1/1dd00bcb-61ed-47ff-bcf6-65ea14350159/virginia.png",
+        "conference": "ACC"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T00:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/bb816803-feb6-424d-a001-8716217ab0fb/pitt-vs-virginia",
+      "priorityConferences": [
+        "ACC"
+      ],
+      "isPriority": true,
+      "priorityRank": 2
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Nebraska",
+        "rank": 3,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/nebraska-DuLTrxvt.png",
+        "conference": "Big Ten"
+      },
+      "home": {
+        "name": "Maryland",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/maryland-C036VOQm.webp",
+        "conference": "Big Ten"
+      },
+      "status": "7:30 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T00:30:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/1bc4c3fe-b7d9-423a-b0e6-2abb39217699/nebraska-vs-maryland",
+      "priorityConferences": [
+        "Big Ten"
+      ],
+      "isPriority": true,
+      "priorityRank": 0
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Northern Iowa",
+        "rank": 17,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/northern-iowa-Doi9W-5_.webp",
+        "conference": "Big 12"
+      },
+      "home": {
+        "name": "Missouri",
+        "rank": 9,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/missouri-CJboYaYk.png",
+        "conference": "Big 12"
+      },
+      "status": "7:30 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T00:30:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/ea9bc082-6a9e-46b5-9191-869b88a4aa9d/northern-iowa-vs-missouri",
+      "priorityConferences": [
+        "Big 12"
+      ],
+      "isPriority": true,
+      "priorityRank": 1
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Ohio State",
+        "rank": 7,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/ohio-state-COrVHPOl.png",
+        "conference": "Big Ten"
+      },
+      "home": {
+        "name": "Indiana",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/data:image/webp;base64,UklGRvwEAABXRUJQVlA4WAoAAAAYAAAAlQAAlQAAQUxQSOoBAAABkLztk2lHFVsrWyubY9u2rTg5t+NkNfaS+/kX7pPlWMtZ2TOxk+t761RXjxEREwA/72OnE01RjWYielU1NVTOq6aayrnf8RqoXFFNkVZnW3FpHOlaRZ2tYbZqHOeOIC0AxedjLVZdIdaSX6jCt2/epP/uTCoZuzfpv3l7OI3pJtOE/qYmKsI0ob/JNJPGDBPJFirNJpKzaEyn0USlkcbM3xFm0Gim0kRjFiMtVJoZiW8RtlrHAMrQOU0IITqmUZnSIYQQ2tkhlO4OTdi2JtBw7PMRpTsOXNTNYcxXlBfeIGXIJ5SeVDlSulFeBssRipQmRypSyH///Xdfkiu5WAtdSeQvw8fXaZ8pWKt8fJ32Se/hbuyusctp48MJpGfGLqeNd8a4Y/V3rrBe7t6HyhH4nLunAXLA3Je8vZwJsi58w9nrBSDv0o98fVwIMq/4yNW75SD3hi88fV4Dsm/s46h7A8i/vZufns3A4d5Bbvp2AY8HBngZ3AtcHh7mpP8g8FkxysfYceC0eoyLkUrgtWGch4la4HaDoQ614tI40rWKOlTDBjd20HNHkBaA4vOxFquuEGvJ3yzysRaprgBrsarKTp+07bw1jnS786TtuWWqOWEiekU1R6ic+6PdedVUULmqmpiZRFNV81MRVlA4ICoCAABwFACdASqWAJYAPpFGmUk/pKKhKlaKm/ASCU3bx38jtOW/nNS09F/T+SHr681WAe6DbOeYD9L/WA/yXqM6IT/b+zL6AHlv+zHkZBwrC+GkMuc9w8qUTpxWC1wrdOBv1CrcCF6W4bfci5OILzhEZcY8HTSP5Ar777hzUklO2zAWcxc08ShdtBQrGB6FPvRFKnCG4DndJcLv9rhoIT3tsfjzod83FLngE9WoawQAAP78XPh9Jxj4grxQ/cVLawIwodSRKwDShK2AIylGG6O/e0/6TjD1QeZmUqVeHdE7Iz1rC6BMYDeEdaYSg4w+vtqY4LHjCJhd8qrD82rpAnw+KXr+P+RQS/lpYNDz0GI9xy4J67AxQxEEm2E+verXJL7cHXax2mfYDm27//fCaDTt4UfbLrjH/Aih/IPa+hNKWNuOL1Nr2H0WB4WoXlku4Pxzm/bMpjBsSrMo4wYuAq9s5xH5tf7zSQgONQHHpyk0z9gB9aC4TGND08aD940aJqI+VS+TxmiuuDVyBvydI2zDV/E6O/8ZXpPmVWXkszDxlVOED+BvPcGb/3SapTDGY2amwmNWcw9unQx7a/cSOM0HGXrxU+1jLYi0lMzhUDPR1gl5LUuZ00zcOBgr/yD+1PbMF2CpdjzP3KQW4Z6rtVp8jeOxXeFdXqOCiPmYIgBa86Pc7Gbv+gFAD9fvH30NifXCONgqGRJCXZ0AEBRzcsbVoe3Fj0DusAEIAAAAAEVYSUa6AAAARXhpZgAASUkqAAgAAAAGABIBAwABAAAAAQAAABoBBQABAAAAVgAAABsBBQABAAAAXgAAACgBAwABAAAAAgAAABMCAwABAAAAAQAAAGmHBAABAAAAZgAAAAAAAADydgEA6AMAAPJ2AQDoAwAABgAAkAcABAAAADAyMTABkQcABAAAAAECAwAAoAcABAAAADAxMDABoAMAAQAAAP//AAACoAQAAQAAAJYAAAADoAQAAQAAAJYAAAAAAAAA",
+        "conference": "Big Ten"
+      },
+      "status": "8:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T01:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/ebe5d41d-2d79-4ef0-a94b-f0286f704fc1/ohio-state-vs-indiana",
+      "priorityConferences": [
+        "Big Ten"
+      ],
+      "isPriority": true,
+      "priorityRank": 0
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Northwestern",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/__l5e/assets-v1/caa5f792-119b-4b44-bb23-c730d8ffc448/northwestern.png",
+        "conference": "Big Ten"
+      },
+      "home": {
+        "name": "Iowa",
+        "rank": 4,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/iowa-BNle6PY2.png",
+        "conference": "Big Ten"
+      },
+      "status": "8:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T01:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/e447d7d3-8cfe-4f3b-8620-e62c47cd7e23/northwestern-vs-iowa",
+      "priorityConferences": [
+        "Big Ten"
+      ],
+      "isPriority": true,
+      "priorityRank": 0
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Northern Illinois",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/northern-illinois-BeC1FsoJ.webp",
+        "conference": "Pac-12"
+      },
+      "home": {
+        "name": "Little Rock",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/little-rock-FwkBH0WE.svg",
+        "conference": "Pac-12"
+      },
+      "status": "8:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T01:00:00.000Z",
+      "watchLabel": "FloWrestling",
+      "watchUrl": "https://www.flowrestling.org/events/2MsAEiiaOC1VtZE9/live/403010",
+      "detailUrl": "https://collegewrestling.com/duals/bd4747f4-2d4e-4dd4-90de-83002bdab307/northern-illinois-vs-little-rock",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Rutgers",
+        "rank": 12,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/rutgers-CKYcSmA-.webp",
+        "conference": "Big Ten"
+      },
+      "home": {
+        "name": "Wisconsin",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/wisconsin-BxDx8JR_.webp",
+        "conference": "Big Ten"
+      },
+      "status": "8:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T01:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/257682f7-1aca-4f82-8d6f-d5235c41837f/rutgers-vs-wisconsin",
+      "priorityConferences": [
+        "Big Ten"
+      ],
+      "isPriority": true,
+      "priorityRank": 0
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "Utah Valley",
+        "rank": 24,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/utah-valley-DiKoyRgm.webp",
+        "conference": "Big 12"
+      },
+      "home": {
+        "name": "Wyoming",
+        "rank": 21,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/wyoming-CJo8tCLF.webp",
+        "conference": "Big 12"
+      },
+      "status": "8:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T01:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/eb742efc-b212-4ffb-bcef-613687a44e60/utah-valley-vs-wyoming",
+      "priorityConferences": [
+        "Big 12"
+      ],
+      "isPriority": true,
+      "priorityRank": 1
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "North Dakota State",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/north-dakota-state-CytuN7-_.webp",
+        "conference": "Pac-12"
+      },
+      "home": {
+        "name": "Cal State Bakersfield",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/cal-state-bakersfield-t68uB-WO.webp",
+        "conference": "Pac-12"
+      },
+      "status": "9:30 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T02:30:00.000Z",
+      "watchLabel": "FloWrestling",
+      "watchUrl": "https://flosports.link/4iFUukx",
+      "detailUrl": "https://collegewrestling.com/duals/21058415-5e3b-4d04-bfd8-e5bb1a4dbe39/north-dakota-state-vs-cal-state-bakersfield",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "South Dakota State",
+        "rank": 22,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/south-dakota-state-D3qXUD4I.webp",
+        "conference": "Pac-12"
+      },
+      "home": {
+        "name": "Cal Poly",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/cal-poly-B120ipvC.webp",
+        "conference": "Pac-12"
+      },
+      "status": "10:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T03:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/7eca8f34-94f4-4db4-ba73-94354ed5abbd/south-dakota-state-vs-cal-poly",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Friday, January 22, 2027",
+      "dateIso": "2027-01-22",
+      "away": {
+        "name": "North Carolina",
+        "rank": 25,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/north-carolina-DSuaYovp.webp",
+        "conference": "ACC"
+      },
+      "home": {
+        "name": "Stanford",
+        "rank": 11,
+        "score": null,
+        "logo": "https://collegewrestling.com/__l5e/assets-v1/69c21a41-94d9-4a61-98dc-dd3407a34127/stanford.png",
+        "conference": "ACC"
+      },
+      "status": "10:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T03:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/958eef5b-c0c9-4f4a-b323-99fe0d8161e3/north-carolina-vs-stanford",
+      "priorityConferences": [
+        "ACC"
+      ],
+      "isPriority": true,
+      "priorityRank": 2
     }
   ]
 }
