@@ -1,323 +1,14 @@
 {
   "source": "collegewrestling.com",
-  "updatedAt": "2027-01-01T23:31:40.942991+00:00",
+  "updatedAt": "2027-01-02T05:58:26.806194+00:00",
   "priorityConferences": [
     "Big Ten",
     "Big 12",
     "ACC"
   ],
-  "totalDuals": 154,
-  "priorityDualsCount": 85,
+  "totalDuals": 148,
+  "priorityDualsCount": 80,
   "duals": [
-    {
-      "dateLabel": "Friday, December 18, 2026",
-      "dateIso": "2026-12-18",
-      "away": {
-        "name": "Gardner-Webb",
-        "rank": null,
-        "score": 23,
-        "logo": "https://collegewrestling.com/assets/gardner-webb-Tba3P0Pq.webp",
-        "conference": "SoCon"
-      },
-      "home": {
-        "name": "Duke",
-        "rank": null,
-        "score": 17,
-        "logo": "https://collegewrestling.com/data:image/webp;base64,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",
-        "conference": "ACC"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "ACCNX",
-      "watchUrl": "https://www.espn.com/watch/player/_/id/851553e0-807b-4091-8ffb-8eaa5ac48374",
-      "detailUrl": "https://collegewrestling.com/duals/879ad5c4-3fc3-419e-a963-f28ddfd6f03d/gardner-webb-vs-duke",
-      "priorityConferences": [
-        "ACC"
-      ],
-      "isPriority": true,
-      "priorityRank": 2
-    },
-    {
-      "dateLabel": "Friday, December 18, 2026",
-      "dateIso": "2026-12-18",
-      "away": {
-        "name": "Lock Haven",
-        "rank": null,
-        "score": 40,
-        "logo": "https://collegewrestling.com/assets/lock-haven-Bk47_IkC.webp",
-        "conference": "MAC"
-      },
-      "home": {
-        "name": "Clarion",
-        "rank": null,
-        "score": 3,
-        "logo": "https://collegewrestling.com/assets/clarion-Ckkdm8fK.webp",
-        "conference": "MAC"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "FloWrestling",
-      "watchUrl": "https://www.flowrestling.org/events/2c7kNrmL9gshbKq7/live/396768",
-      "detailUrl": "https://collegewrestling.com/duals/f07a173c-9b0d-4069-8a1f-736dfd1bac4f/lock-haven-vs-clarion",
-      "priorityConferences": [],
-      "isPriority": false,
-      "priorityRank": 99
-    },
-    {
-      "dateLabel": "Friday, December 18, 2026",
-      "dateIso": "2026-12-18",
-      "away": {
-        "name": "Cal Poly",
-        "rank": null,
-        "score": 24,
-        "logo": "https://collegewrestling.com/assets/cal-poly-B120ipvC.webp",
-        "conference": "Pac-12"
-      },
-      "home": {
-        "name": "Air Force",
-        "rank": null,
-        "score": 15,
-        "logo": "https://collegewrestling.com/data:image/webp;base64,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",
-        "conference": "Pac-12"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "FloWrestling",
-      "watchUrl": "https://www.flowrestling.org/events/16305674-2026-cal-poly-vs-air-force",
-      "detailUrl": "https://collegewrestling.com/duals/7cdf721c-1bb7-4b4b-a8ec-68ba117c35c0/cal-poly-vs-air-force",
-      "priorityConferences": [],
-      "isPriority": false,
-      "priorityRank": 99
-    },
-    {
-      "dateLabel": "Friday, December 18, 2026",
-      "dateIso": "2026-12-18",
-      "away": {
-        "name": "Virginia Tech",
-        "rank": 5,
-        "score": 37,
-        "logo": "https://collegewrestling.com/__l5e/assets-v1/ebe0389b-e641-4194-ba04-c69fab8dd715/virginia-tech.png",
-        "conference": "ACC"
-      },
-      "home": {
-        "name": "Appalachian State",
-        "rank": null,
-        "score": 6,
-        "logo": "https://collegewrestling.com/assets/appalachian-state-Dr9lVPyz.webp",
-        "conference": "SoCon"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "FloWrestling",
-      "watchUrl": "https://www.flowrestling.org/events/2WRmrePMCPxM4uo9/live/404671",
-      "detailUrl": "https://collegewrestling.com/duals/35451697-4f21-493d-852a-c658961645bf/virginia-tech-vs-appalachian-state",
-      "priorityConferences": [
-        "ACC"
-      ],
-      "isPriority": true,
-      "priorityRank": 2
-    },
-    {
-      "dateLabel": "Friday, December 18, 2026",
-      "dateIso": "2026-12-18",
-      "away": {
-        "name": "Davidson",
-        "rank": null,
-        "score": 20,
-        "logo": "https://collegewrestling.com/assets/davidson-D6j-kCsO.webp",
-        "conference": "SoCon"
-      },
-      "home": {
-        "name": "Bellarmine",
-        "rank": null,
-        "score": 14,
-        "logo": "https://collegewrestling.com/assets/bellarmine-CJ3URfZz.webp",
-        "conference": "SoCon"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "ESPN",
-      "watchUrl": "https://www.espn.com/watch/player/_/id/7370d31f-f6e3-406c-a7ab-3ac97e889100?om-navmethod=espn%3Aglobalsearch%3Aresults",
-      "detailUrl": "https://collegewrestling.com/duals/b15a3bc0-af21-4b4a-b2cd-e6538d2134b7/davidson-vs-bellarmine",
-      "priorityConferences": [],
-      "isPriority": false,
-      "priorityRank": 99
-    },
-    {
-      "dateLabel": "Friday, December 18, 2026",
-      "dateIso": "2026-12-18",
-      "away": {
-        "name": "NC State",
-        "rank": 13,
-        "score": 31,
-        "logo": "https://collegewrestling.com/__l5e/assets-v1/e87fcb8e-a892-4304-b307-28fdd2a971a7/nc-state.png",
-        "conference": "ACC"
-      },
-      "home": {
-        "name": "Buffalo",
-        "rank": null,
-        "score": 6,
-        "logo": "https://collegewrestling.com/assets/buffalo-sVx5DA_t.webp",
-        "conference": "MAC"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "ESPN+",
-      "watchUrl": "https://www.espn.com/watch/player/_/id/d02a2896-91b8-491a-a633-724aad4e3223",
-      "detailUrl": "https://collegewrestling.com/duals/8828f714-705f-4960-8955-67c5e159957f/nc-state-vs-buffalo",
-      "priorityConferences": [
-        "ACC"
-      ],
-      "isPriority": true,
-      "priorityRank": 2
-    },
-    {
-      "dateLabel": "Friday, December 18, 2026",
-      "dateIso": "2026-12-18",
-      "away": {
-        "name": "SIUE",
-        "rank": null,
-        "score": 20,
-        "logo": "https://collegewrestling.com/assets/siue-Tn9juRcX.webp",
-        "conference": "MAC"
-      },
-      "home": {
-        "name": "Central Michigan",
-        "rank": null,
-        "score": 14,
-        "logo": "https://collegewrestling.com/assets/central-michigan-CwRtO8Cg.webp",
-        "conference": "MAC"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "Chippewas All-Access",
-      "watchUrl": "https://cmuchippewas.com/watch/?Live=1327&type=Live",
-      "detailUrl": "https://collegewrestling.com/duals/5136c86c-2210-4baa-aa4a-b753e6bc1576/siue-vs-central-michigan",
-      "priorityConferences": [],
-      "isPriority": false,
-      "priorityRank": 99
-    },
-    {
-      "dateLabel": "Friday, December 18, 2026",
-      "dateIso": "2026-12-18",
-      "away": {
-        "name": "Franklin & Marshall",
-        "rank": null,
-        "score": 3,
-        "logo": "https://collegewrestling.com/assets/franklin-marshall-DbfMejyw.webp",
-        "conference": "EIWA"
-      },
-      "home": {
-        "name": "Lehigh",
-        "rank": 19,
-        "score": 39,
-        "logo": "https://collegewrestling.com/__l5e/assets-v1/3fec638d-a1eb-40e0-ad1f-620c558fb34c/lehigh.png",
-        "conference": "EIWA"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "FloWrestling",
-      "watchUrl": "https://flosports.link/4dTUT07",
-      "detailUrl": "https://collegewrestling.com/duals/0ff9db72-3d42-4d3c-8826-0628125d314f/franklin-and-marshall-vs-lehigh",
-      "priorityConferences": [],
-      "isPriority": false,
-      "priorityRank": 99
-    },
-    {
-      "dateLabel": "Friday, December 18, 2026",
-      "dateIso": "2026-12-18",
-      "away": {
-        "name": "Kent State",
-        "rank": null,
-        "score": 0,
-        "logo": "https://collegewrestling.com/assets/kent-state-DOd8D7W8.webp",
-        "conference": "MAC"
-      },
-      "home": {
-        "name": "Ohio State",
-        "rank": 7,
-        "score": 43,
-        "logo": "https://collegewrestling.com/assets/ohio-state-COrVHPOl.png",
-        "conference": "Big Ten"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "",
-      "watchUrl": "",
-      "detailUrl": "https://collegewrestling.com/duals/9c680b7f-46dc-4aa9-8aa6-31f375929f30/kent-state-vs-ohio-state",
-      "priorityConferences": [
-        "Big Ten"
-      ],
-      "isPriority": true,
-      "priorityRank": 0
-    },
-    {
-      "dateLabel": "Friday, December 18, 2026",
-      "dateIso": "2026-12-18",
-      "away": {
-        "name": "Northern Iowa",
-        "rank": 17,
-        "score": 20,
-        "logo": "https://collegewrestling.com/assets/northern-iowa-Doi9W-5_.webp",
-        "conference": "Big 12"
-      },
-      "home": {
-        "name": "West Virginia",
-        "rank": null,
-        "score": 15,
-        "logo": "https://collegewrestling.com/data:image/webp;base64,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bnRJRD0ieG1wLmRpZDo5ZTI5NjI5Yy01YWMwLWU0NGUtYThmZC1iNzI3NjVmMTg1MzUiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6NkJEOERGMTc2NTkyMTFFNzk2N0VDMTI3OEUyRTQ0RkQiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6NkJEOERGMTY2NTkyMTFFNzk2N0VDMTI3OEUyRTQ0RkQiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTUuNSAoTWFjaW50b3NoKSI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOmIzNzg2ZjA0LWY2MzMtNGQ3Mi1hZGRjLWI5ZjQ0MzE5MGE2YSIgc3RSZWY6ZG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOmRlZDlkMTU0LWE2MzMtMTE3YS04MDM2LWY0YmE1MzUyNTlmMyIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Pg==",
-        "conference": "Big 12"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "ESPN+",
-      "watchUrl": "https://www.espn.com/watch/player/_/id/3ca36bb4-184e-4ac9-8cec-24c204f93202",
-      "detailUrl": "https://collegewrestling.com/duals/3ca97d3a-3d59-40b2-afdc-899196ce11fa/northern-iowa-vs-west-virginia",
-      "priorityConferences": [
-        "Big 12"
-      ],
-      "isPriority": true,
-      "priorityRank": 1
-    },
-    {
-      "dateLabel": "Friday, December 18, 2026",
-      "dateIso": "2026-12-18",
-      "away": {
-        "name": "South Dakota State",
-        "rank": 22,
-        "score": 19,
-        "logo": "https://collegewrestling.com/assets/south-dakota-state-D3qXUD4I.webp",
-        "conference": "Pac-12"
-      },
-      "home": {
-        "name": "North Carolina",
-        "rank": 25,
-        "score": 16,
-        "logo": "https://collegewrestling.com/assets/north-carolina-DSuaYovp.webp",
-        "conference": "ACC"
-      },
-      "status": "Final",
-      "isFinal": true,
-      "datetimeIso": "",
-      "watchLabel": "Sanford Sports",
-      "watchUrl": "https://team1sports.com/sanfordsports/?B=5065237",
-      "detailUrl": "https://collegewrestling.com/duals/30c11d1d-a408-47e0-8b35-357d2daf87c2/south-dakota-state-vs-north-carolina",
-      "priorityConferences": [
-        "ACC"
-      ],
-      "isPriority": true,
-      "priorityRank": 2
-    },
     {
       "dateLabel": "Saturday, December 19, 2026",
       "dateIso": "2026-12-19",
@@ -4341,6 +4032,143 @@
       ],
       "isPriority": true,
       "priorityRank": 2
+    },
+    {
+      "dateLabel": "Saturday, January 23, 2027",
+      "dateIso": "2027-01-23",
+      "away": {
+        "name": "Buffalo",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/buffalo-sVx5DA_t.webp",
+        "conference": "MAC"
+      },
+      "home": {
+        "name": "Hofstra",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/hofstra-DPK4Ys9U.webp",
+        "conference": "EIWA"
+      },
+      "status": "11:00 AM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T16:00:00.000Z",
+      "watchLabel": "FloCollege",
+      "watchUrl": "https://flosports.link/4fPSeVz",
+      "detailUrl": "https://collegewrestling.com/duals/2b156eaf-46b1-47fb-85ca-e8fd6ac62f84/buffalo-vs-hofstra",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Saturday, January 23, 2027",
+      "dateIso": "2027-01-23",
+      "away": {
+        "name": "Morgan State",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/morgan-state-CduRuge9.webp",
+        "conference": "EIWA"
+      },
+      "home": {
+        "name": "Lehigh",
+        "rank": 19,
+        "score": null,
+        "logo": "https://collegewrestling.com/__l5e/assets-v1/3fec638d-a1eb-40e0-ad1f-620c558fb34c/lehigh.png",
+        "conference": "EIWA"
+      },
+      "status": "1:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T18:00:00.000Z",
+      "watchLabel": "FloWrestling",
+      "watchUrl": "https://flosports.link/47uv7fr",
+      "detailUrl": "https://collegewrestling.com/duals/bc0bb20f-f861-4eb9-9a0d-f8971f0bca02/morgan-state-vs-lehigh",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Saturday, January 23, 2027",
+      "dateIso": "2027-01-23",
+      "away": {
+        "name": "Buffalo",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/buffalo-sVx5DA_t.webp",
+        "conference": "MAC"
+      },
+      "home": {
+        "name": "LIU",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/liu-BiAi8RuB.webp",
+        "conference": "EIWA"
+      },
+      "status": "3:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T20:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/0418056b-cbb3-4637-b735-4ad68d1c2878/buffalo-vs-liu",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Saturday, January 23, 2027",
+      "dateIso": "2027-01-23",
+      "away": {
+        "name": "Navy",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/navy-CT47uwq1.webp",
+        "conference": "EIWA"
+      },
+      "home": {
+        "name": "Drexel",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/drexel-Fmu3MtFR.webp",
+        "conference": "EIWA"
+      },
+      "status": "6:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-23T23:00:00.000Z",
+      "watchLabel": "FloWrestling",
+      "watchUrl": "https://www.flowrestling.org/events/16279768-2027-navy-vs-drexel/information",
+      "detailUrl": "https://collegewrestling.com/duals/6ee55f20-9e91-418f-8606-797c6f88c327/navy-vs-drexel",
+      "priorityConferences": [],
+      "isPriority": false,
+      "priorityRank": 99
+    },
+    {
+      "dateLabel": "Saturday, January 23, 2027",
+      "dateIso": "2027-01-23",
+      "away": {
+        "name": "Iowa State",
+        "rank": 6,
+        "score": null,
+        "logo": "https://collegewrestling.com/__l5e/assets-v1/0d1a2b74-b045-4961-a3d0-0ed8a9f7f8f2/iowa-state.png",
+        "conference": "Big 12"
+      },
+      "home": {
+        "name": "Lock Haven",
+        "rank": null,
+        "score": null,
+        "logo": "https://collegewrestling.com/assets/lock-haven-Bk47_IkC.webp",
+        "conference": "MAC"
+      },
+      "status": "7:00 PM",
+      "isFinal": false,
+      "datetimeIso": "2027-01-24T00:00:00.000Z",
+      "watchLabel": "",
+      "watchUrl": "",
+      "detailUrl": "https://collegewrestling.com/duals/3e805ab1-9cf4-4aae-b7eb-7df4185d312a/iowa-state-vs-lock-haven",
+      "priorityConferences": [
+        "Big 12"
+      ],
+      "isPriority": true,
+      "priorityRank": 1
     }
   ]
 }
